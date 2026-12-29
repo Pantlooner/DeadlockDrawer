@@ -2,7 +2,7 @@
 
 A script that draws line-art images on the Deadlock map for you. Give it up to nine images, assign each to an F key, and press the key in a match to have the picture drawn instantly and cleanly.
 
-**Video showcase:** [add your YouTube link here]
+**Video showcase:** [https://youtu.be/liT782ct68A]
 
 ## Important notices
 
@@ -101,4 +101,4 @@ Use `--preview` to check an image before using it. Supported formats include PNG
 
 ## License
 
-[Add your license here. MIT is a common choice.]
+[https://mit-license.org]
